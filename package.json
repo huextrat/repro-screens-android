@@ -5,6 +5,7 @@
   "scripts": {
     "start": "expo start --dev-client",
     "web": "expo start --web",
+    "prebuild": "expo prebuild --clean",
     "android": "expo run:android",
     "ios": "expo run:ios"
   },
@@ -26,7 +27,7 @@
     "react-native-edge-to-edge": "1.6.0",
     "react-native-gesture-handler": "~2.24.0",
     "react-native-safe-area-context": "5.4.0",
-    "react-native-screens": "~4.11.1",
+    "react-native-screens": "~4.15.1",
     "react-native-web": "^0.20.0"
   },
   "devDependencies": {

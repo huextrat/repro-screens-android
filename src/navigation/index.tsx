@@ -51,6 +51,10 @@ const HomeTabs = createBottomTabNavigator({
 });
 
 const RootStack = createNativeStackNavigator({
+  screenOptions: {
+    gestureEnabled: true,
+    fullScreenGestureEnabled: true
+  },
   screens: {
     HomeTabs: {
       screen: HomeTabs,

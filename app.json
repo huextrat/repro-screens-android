@@ -10,7 +10,8 @@
     "scheme": "reproscreensandroid",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.reproscreensandroid"
+      "bundleIdentifier": "com.reproscreensandroid",
+      "appleTeamId": "63788HPR72"
     },
     "android": {
       "adaptiveIcon": {
